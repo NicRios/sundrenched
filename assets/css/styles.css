@@ -224,7 +224,7 @@ dialog .search-status{font-size:13px;margin:20px 0 8px}
 }
 @media(max-width:640px){
   .utility-inner{font-size:10px;gap:8px}
-  .utility-inner>span{font-size:9px;letter-spacing:0}
+  .utility-inner>span{font-size:clamp(11px,3.3vw,13px);letter-spacing:0} /* was a fixed 9px; scales 11px (320 wide) to 13px (395+), stays one line beside the four icons, and sits just above the tablet size (12px) so there is no step at 641px */
   .utility-inner nav{gap:2px}
   .utility-actions .icon-button{width:26px;height:32px}
   .utility-actions .icon-button svg{width:14px;height:14px}
