@@ -133,6 +133,7 @@ dialog .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;mar
 .journal-entry{padding:20px 0;border-top:1px solid #563e3633}
 .journal-entry h3{font-size:25px}
 .journal-entry a,dialog details a{text-decoration:underline;text-underline-offset:4px}
+.link-arrow{display:inline-block;width:.85em;height:.85em;vertical-align:-.1em;fill:none;stroke:currentColor;stroke-width:.9;stroke-linecap:round;stroke-linejoin:round} /* text link arrow as an SVG, same reason as .mobile-shop svg */
 details{padding:18px 0;border-top:1px solid #563e3633}
 summary{font-size:17px;font-weight:600;cursor:pointer}
 .search-form label{display:block;font-size:13px;font-weight:600;margin-bottom:10px}
@@ -239,7 +240,8 @@ dialog .search-status{font-size:13px;margin:20px 0 8px}
   .menu-icon{width:17px;height:12px;border-top:1.5px solid;border-bottom:1.5px solid;position:relative}
   .menu-icon::after{content:'';position:absolute;top:4px;left:0;right:0;border-top:1.5px solid}
   .mobile-shop{display:flex;align-items:center;justify-content:space-between;justify-self:end;min-width:60px}
-  .mobile-shop span{font-size:14px;line-height:1}
+  /* The arrow is an SVG, not the text character U+2197: iOS draws that character as a colour emoji (a blue box). Same arrow as the Shop now button, cropped to its own box and thinned to match the old text arrow (14px box, about 13px of ink). */
+  .mobile-shop svg{flex:none;width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:.75;stroke-linecap:round;stroke-linejoin:round}
   .mobile-nav{display:flex;flex-direction:column;gap:0;padding:0 0 22px}
   .mobile-nav a,.mobile-nav button{padding:14px 0;border-top:1px solid #563e3622;background:none;text-align:left;font-weight:500}
   .hero::before{padding-top:calc((90.9091% + 10px)*1.5)} /* phone banner is 50% taller than the original 0.909 ratio + 10px */
